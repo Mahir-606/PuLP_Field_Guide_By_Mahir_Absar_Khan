@@ -1,0 +1,147 @@
+## Symbols
+`+=` (adding objective/constraints) | ix-iadd
+`<=`, `>=`, `==` in constraints | ix-constraint, sr-G1
+## A
+
+absolute value | ix-abs
+`add_column()` | ix-add-column, sr-D9
+`addConstraint()` | ix-addconstraint, sr-B8
+`add_variable()` | ix-add-variable, sr-D1
+`add_variable_dict()` | ix-add-variable-dict, sr-D6
+`add_variable_dicts()` | ix-add-variable-dicts, sr-D4
+`add_variable_matrix()` | ix-add-variable-matrix, sr-D7
+AHP (analytic hierarchy process) | ex-r04
+alternative optima | ch1-the-geometry-of-a-linear-program
+assignment problem | ex-e07
+## B
+big-M | ix-bigm, ex-h03
+bin packing | ex-m08
+binary variable | ix-categories, ex-e05
+binding constraint | ch1-sensitivity-analysis-duals-reduced-costs-and-slack
+blending problem | ex-e08
+branch-and-bound | ch1-how-solvers-find-answers
+## C
+CBC solver | ix-coin-cmd, ch2-installing-pulp-with-the-cbc-solver
+`changeRHS()` | ix-changerhs, sr-G6
+Chebyshev (min–max) fit | ix-minmax
+`COIN_CMD` | ix-coin-cmd, ix-solver-options, sr-H5
+column generation | ex-h09
+`constraints()` | ix-constraints, sr-B10
+convexity | ch1-kinds-of-models
+`copy()`, `deepcopy()` | ix-copy, sr-B19
+covering (set, maximal) | ex-m03
+CVaR | ex-r10
+cutting stock | ex-h09
+## D
+debugging checklist | ix-debug-status
+decision variables | ch1-the-ingredients-of-a-model
+`dj` (reduced cost) | ix-dj, ex-e10, sr-E8
+duality | ch1-sensitivity-analysis-duals-reduced-costs-and-slack
+## E
+either–or constraints | ix-eitheror
+elastic constraints (removed) | ix-soft
+epsilon-constraint method | ex-m07
+error messages | ix-errors
+EVPI, VSS | ex-h06
+## F
+facility location | ex-m02, ex-h05
+feasible region | ch1-the-geometry-of-a-linear-program
+fixed charge | ix-fixedcharge
+`fixValue()` | ix-fixvalue, sr-E14
+`fromJson()`, `fromDict()` | ix-fromjson
+## G
+gap (optimality) | ch1-how-solvers-find-answers, ix-status
+`gapRel`, `gapAbs` | ix-solver-options, sr-I3
+`GapLimit` status | ix-status, ex-h08, sr-K7
+`get_constraint_by_name()` | ix-get-constraint, sr-B11
+`getSolver()` | ix-getsolver, sr-H11
+goal programming | ix-soft
+graph colouring | ex-m06
+## H
+`has_solution` | ix-status, sr-J3
+`HiGHS`, `HiGHS_CMD` | ix-highs, sr-H6
+## I
+infeasible models | ix-infeasible
+installation | ch2-installing-pulp-with-the-cbc-solver
+integer variable | ix-categories, ex-e04
+inventory balance | ex-m01
+`isMIP()` | ix-inspect, sr-B15
+## J
+job-shop scheduling | ex-h03
+## K
+knapsack problem | ex-e05
+## L
+legacy (PuLP 2.x/3.x) code | ix-legacy-table
+linear, meaning of | ch1-what-linear-means
+`listSolvers()` | ix-listsolvers, sr-H10
+logical constraints | ix-logic, ex-m10
+lot sizing | ex-h04
+LP relaxation | ch1-how-solvers-find-answers, ex-e04
+`LpAffineExpression` | ix-lpaffineexpression
+`LpBinary`, `LpInteger`, `LpContinuous` | ix-lpbinary, sr-A8
+`LpConstraint` | ix-lpconstraint
+`lpDot()` | ix-lpdot, sr-F3
+`LpMaximize`, `LpMinimize` | ix-lpminimize, sr-A5
+`LpProblem()` | ix-lpproblem, sr-B1
+`LpSolveStats` | ix-lpsolvestats
+`LpSolveStatus` | ix-status
+`lpSum()` | ix-lpsum, sr-F2
+## M
+McCormick linearization | ix-products
+min–max and max–min | ix-minmax, ex-m09
+multi-objective optimization | ex-m07, ix-sequentialsolve
+## N
+network flow | ex-m04, ex-m05
+nonlinear expressions (errors) | ix-nonlinear
+numerical issues | ix-numerics
+`numVariables()`, `numConstraints()` | ix-numvariables, sr-B14
+NumPy integers (error) | ix-errors, ex-r03
+## O
+objective function | ix-objective
+## P
+p-median | ex-h10, ex-r01
+pandas | ix-pandas-vars, ix-reading
+performance tips | ix-performance
+`pi` (shadow price) | ix-pi, ex-e10, sr-G11
+pickling (not supported) | ix-save
+piecewise-linear functions | ix-piecewise, ex-h07
+product of variables | ix-products
+`PULP_CBC_CMD` (removed) | ix-solvers, ix-legacy-table
+## R
+ratios and shares | ix-ratios, ex-e03
+reading results | ix-reading
+`remove_variables()` | ix-remove-variables, sr-B20
+## S
+`sequentialSolve()` | ix-sequentialsolve, sr-H4
+`setInitialValue()` | ix-setinitialvalue, sr-E13
+`setObjective()` | ix-setobjective, sr-B6
+shadow price | ch1-sensitivity-analysis-duals-reduced-costs-and-slack, ix-pi
+shortest path | ex-m04
+simplex method | ch1-how-solvers-find-answers
+`slack` | ix-slack, sr-G10
+soft constraints | ix-soft
+`solve()` | ix-solve, sr-H1
+solver options | ix-solver-options
+SOS2 | ix-piecewise
+status codes | ix-status
+stochastic programming | ex-h06
+subtour elimination | ex-h01
+symmetry breaking | ix-symmetry, ex-m06
+syntax reference, complete (Appendix B) | appSR, sr-alpha
+## T
+`timeLimit` | ix-solver-options, ex-h10, sr-I2
+`toDict()`, `toJson()` | ix-tojson, sr-C3
+transportation problem | ex-e06
+travelling salesperson | ex-h01
+## U
+unbounded models | ix-unbounded
+unit commitment | ex-h08
+## V
+`valid()`, `roundSolution()` | ix-valid, sr-B22
+`value()` | ix-value, ix-value-method, sr-E4
+`variables()`, `variablesDict()` | ix-variables, sr-B12
+`varValue` | ix-varvalue, sr-E5
+vehicle routing | ex-h02
+## W
+warm start | ix-setinitialvalue, ex-m08
+`writeLP()`, `writeMPS()` | ix-writelp, sr-C1

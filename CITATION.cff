@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this book or its code in your work, please cite it as below."
+type: book
+title: "PuLP: Linear & Integer Optimization in Python — A Field Guide & Reference"
+authors:
+  - family-names: "Khan"
+    given-names: "Mahir Absar"
+date-released: 2026-12-06
+version: "1.0"
+url: "https://github.com/Mahir-606/PuLP_Field_Guide_By_Mahir_Absar_Khan"
+repository-code: "https://github.com/Mahir-606/PuLP_Field_Guide_By_Mahir_Absar_Khan"
+keywords:
+  - PuLP
+  - Python
+  - linear programming
+  - integer programming
+  - mixed-integer programming
+  - optimization
+  - operations research

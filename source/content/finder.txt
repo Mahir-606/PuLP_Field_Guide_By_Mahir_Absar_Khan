@@ -1,0 +1,68 @@
+## Getting started
+Look up any PuLP name: its structure, meaning and an example | #appSR Appendix B, #sr-alpha A–Z list
+Install PuLP and a solver; check what works | #ch2-installing-pulp-with-the-cbc-solver Install, #ch2-checking-that-a-solver-is-available Check
+Write my first complete model | E01, #ch3-a-first-model-step-by-step Recipe
+Copy a clean model template | #ch3-a-template-to-copy Template
+Understand LP, IP, MILP and how solvers work | #ch1-kinds-of-models Kinds, #ch1-how-solvers-find-answers Solvers
+## Variables and data
+Create one variable per item from a dictionary | E02, E05, #ix-add-variable-dicts Ch.5
+Create two-index variables (from × to, worker × task) | E06, E07, #ix-add-variable-dict Ch.5
+Create three-index variables (nurse × day × shift) | M09, R02
+Give each variable its own upper bound | M05, #ix-add-variable-dict Ch.5
+Create variables only for pairs that exist (sparse) | M04, R01, R03
+Use whole numbers or yes/no decisions | E04, E05, #ix-categories Types
+Work with pandas DataFrames | H05, #ix-pandas-vars pandas, #ix-reading Results
+Use NumPy data without type errors | R03, R04, #ix-errors Errors
+## Objectives and constraints
+Sum over a set, or over part of a set | E02, #ix-lpsum lpSum
+Write percentage / share-of-total rules | E03, E08, #ix-ratios Ratios
+Meet supply and demand (transportation) | E06, M05
+Balance inventory over time periods | M01, H04
+Wrap around a cyclic schedule (day 0 after day 6) | E09
+Model networks, paths and flows | M04, M05, H01
+Change a constraint's right-hand side and re-solve | E10, M07, #ix-changerhs changeRHS
+## Logic and non-linear-looking rules
+Pay a fixed cost only if something is used | M02, #ix-fixedcharge Ch.8
+"If A then B", "not both", "at least one" | M10, #ix-logic Logic
+Either one rule or another must hold | H03, #ix-eitheror Either-or
+Minimum batch or "zero or at least L" | H04, #ix-fixedcharge Ch.8
+Minimize the maximum (fairness, makespan) | M09, H03, #ix-minmax Min-max
+Absolute values and robust (L1) regression | #ix-abs Abs
+Multiply a binary by a continuous variable | #ix-products Products
+Volume discounts / piecewise costs | H07, #ix-piecewise Piecewise
+Soft constraints, penalties, goal programming | #ix-soft Soft
+Remove symmetric copies to speed up solving | M06, M08, #ix-symmetry Symmetry
+## Classic problem types
+Product mix / resource allocation | E01, E10
+Diet and blending | E02, E08
+Knapsack and project selection | E05, M10, R07
+Assignment and matching | E07
+Staff and nurse scheduling | E09, M09, R02
+Facility location and network design | M02, H05, H10, R01
+Set covering and maximal covering | M03
+Bin packing | M08
+Timetabling / graph colouring | M06
+Travelling salesperson | H01
+Vehicle routing with capacities | H02
+Job-shop and machine scheduling | H03
+Lot sizing with setups | H04
+Power generation scheduling | H08
+Cutting stock / column generation | H09
+## Uncertainty, trade-offs and research methods
+Several objectives and Pareto fronts | M07, R08, #ix-sequentialsolve Lexicographic
+Decide now, before demand is known (scenarios) | H06
+Risk-averse planning (CVaR) and Monte Carlo | R10
+Combine expert judgements (AHP) with an IP | R04
+Fit parameters from data, then optimize | R08
+Evaluate LLM-generated optimization models | R09
+Reproduce a published model and compare | R02, R06
+## Solving, results and troubleshooting
+Set time limits, gaps, warm starts | M08, H10, #ix-solver-options Options
+Read shadow prices, slack and reduced costs | E10, #ix-lpconstraint Ch.6
+Understand Optimal, GapLimit, TimeLimit | H08, H10, #ix-status Status
+Model says Infeasible: find out why | M05, #ix-infeasible Infeasible
+Model says Unbounded | #ix-unbounded Unbounded
+Model is too slow | H10, #ix-performance Speed
+Understand an error message | #ix-errors Errors
+Read or run PuLP 2.x / 3.x code from a paper | #ix-legacy-table Ch.10
+Save, load or inspect a model file | #ix-save Save, #ch3-looking-inside-the-model Inspect

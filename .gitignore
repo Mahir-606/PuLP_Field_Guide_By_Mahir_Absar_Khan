@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Files written when the examples run
+examples/**/*.lp
+examples/**/*.mps
+examples/**/*.json
+examples/**/*.log
+examples/**/*.sol
+
+# Book build output and downloaded fonts
+source/build/
+source/fonts/
+source/node_modules/
+*.tgz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
