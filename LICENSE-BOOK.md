@@ -17,9 +17,10 @@ in any form or by any means, without the prior written permission of the
 author, except for brief quotations in reviews and scholarly works with full
 attribution.
 
-**The code is free.** All program code in this repository, including the
+**The code is free.** All program code in this repository (the example
+programs in `examples/` and the build scripts in `source/`), including the
 code listings printed in the book, is released under the MIT License (see
-`LICENSE`). You may copy, adapt and use it in your own projects, assignments
+`LICENSE`). The MIT License does not apply to the book content listed above. You may copy, adapt and use it in your own projects, assignments
 and research.
 
 For permissions, please contact the author through his GitHub profile:
